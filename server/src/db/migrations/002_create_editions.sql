@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS editions (
+  id SERIAL PRIMARY KEY,
+  year INTEGER UNIQUE NOT NULL,
+  voting_closes_at TIMESTAMP,
+  results_visible BOOLEAN NOT NULL DEFAULT FALSE
+);
